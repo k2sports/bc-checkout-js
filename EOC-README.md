@@ -259,3 +259,4 @@ Withdrawal Terms & Place Order button
 - packages/core/src/app/eoc/loop/LoopReturnsOption.tsx
 - packages/core/src/app/eoc/loop/checkoutHelpers.ts
 - packages/core/src/app/eoc/loop/types.ts
+- packages/core/src/app/shipping/getFilteredShippingOptions.tsx
