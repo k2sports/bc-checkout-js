@@ -148,8 +148,6 @@ const OrderSummaryItem: FunctionComponent<OrderSummaryItemProps> = ({
       {!isReturnsProduct && <figure className="product-column product-figure">{image}</figure>}
       {/* eoc custom content end */}
 
-      <figure className="product-column product-figure">{image}</figure>
-
       <div className="product-column product-body">
         <h4
           className="product-title optimizedCheckout-contentPrimary body-medium"
